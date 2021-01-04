@@ -10,3 +10,26 @@
 https://github.com/ethereum/eth2.0-deposit-cli/
 
 https://github.com/ethereum/eth2.0-specs
+
+## Answers
+
+2. `deposit.json` or `deposit_data.json` in not compatible with `nimbus` client. Code for converting to `nimbus`:
+
+```
+# redo assigments on all 96 to convert it into nimbus deposits.json
+
+$GO_PATH/bin/eth2-val-tools deposit-data \
+--source-min=0 \
+--source-max=$VALIDATOR_OFFSET \
+--amount="$DEPOSIT_AMOUNT" \
+--fork-version="$FORK_VERSION" \
+--withdrawals-mnemonic="$WITHDRAWALS_MNEMONIC" \
+--validators-mnemonic="$VALIDATORS_MNEMONIC" > /root/multinet/repo/deposits/assignments.json 2>&1
+
+cat /root/multinet/repo/deposits/assignments.json \
+| jq -s '.' \
+| jq 'map({pubkey:.pubkey, signature:.signature,withdrawal_credentials:.withdrawal_credentials,amount:.value})' \
+> /root/multinet/repo/deposits/deposits.json
+
+echo "Deposits done."
+```
