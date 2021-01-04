@@ -17,4 +17,4 @@ https://github.com/ethereum/eth2.0-pm/tree/master/interop/mocked_start
 
 ### Question no. 2
 
-Here
+[HERE](https://github.com/silesiacoin/multinet/wiki/Question-no.-2)
