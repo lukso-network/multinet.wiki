@@ -1,4 +1,10 @@
+## Questions
+
 1. `eth2.0-deposit` - is network name significant in `deposit.json` for eth2.0 clients?
 2. `eth2.0-deposit` CLI compatibility with `nimbus`
 3. Can `prysm` client validator decode Parity header? `prysm` <-> `l14` testnet communication about deposit contract state
 4. Can `eth2.0` testnet (`multinet`) work with both `genesis.ssz` and `deposit contract` validators list?
+
+## Links
+
+https://github.com/ethereum/eth2.0-deposit-cli/
