@@ -8,3 +8,5 @@
 ## Links
 
 https://github.com/ethereum/eth2.0-deposit-cli/
+
+https://github.com/ethereum/eth2.0-specs
