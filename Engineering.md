@@ -13,7 +13,7 @@ https://github.com/ethereum/eth2.0-specs
 
 ## Answers
 
-2. `deposit.json` or `deposit_data.json` in not compatible with `nimbus` client. Code for converting to `nimbus`:
+2. `deposit.json` or `deposit_data.json` is not compatible with `nimbus` client. Code for converting to `nimbus`:
 
 ```
 # redo assigments on all 96 to convert it into nimbus deposits.json
