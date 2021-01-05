@@ -22,3 +22,13 @@ https://github.com/ethereum/eth2.0-pm/tree/master/interop/mocked_start
 ### Question no. 2
 
 [HERE](https://github.com/silesiacoin/multinet/wiki/Question-no.-2)
+
+
+### Question no. 3
+
+[HERE](https://github.com/silesiacoin/multinet/wiki/Question-no.-3)
+
+
+### Question no. 4
+
+[HERE](https://github.com/silesiacoin/multinet/wiki/Question-no.-4)
