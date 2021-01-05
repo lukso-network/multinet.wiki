@@ -1,1 +1,1 @@
-Elrond shards security
+# Secure Proof of Stake
