@@ -32,6 +32,8 @@ In the output directory, a `prysm` dir is placed, with the following contents:
   - The wallet name is called `Assigned`, and the keys are `Assigned/val_<pubkey here>` (excluding `<` and `>`) The pubkey is hex encoded, without `0x`.
   - The wallet also contains an `index` file and all other ethdo-specific things
 
+### Deposit JSON file (validators list).
+
 Example `deposit_data.json` file content:
 
 ```
