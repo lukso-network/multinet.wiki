@@ -52,7 +52,7 @@ Example `deposit_data.json` file content:
 ]
 ```
 
-Validator list array schema:
+Validators list array schema:
 ```
 [
     {
