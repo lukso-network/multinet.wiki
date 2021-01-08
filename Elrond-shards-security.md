@@ -10,3 +10,11 @@ Block proposer broadcast new block to all validators, after successful validatio
 Valid block is broadcasted, hash, signature, inclusion proof and shard number are sent to the metachain.
 
 # Cross-shard transactions
+In Elrond every block consists of: header, and the list of **miniblocks** containing actual transactions.
+Miniblocks are separated based on combination of sender and receiver:
+* Internal shard transactions (shard #0 -> shard #0)
+* Receiver in different shard (shard #0 -> shard #1)
+* Sender in different shard (shard #1 -> shard #0)
+
+
+
