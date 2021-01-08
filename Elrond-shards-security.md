@@ -8,3 +8,5 @@ Then, consensus leader can sign current block and signature becomes randomness s
 
 Block proposer broadcast new block to all validators, after successful validation nodes return signatures to be aggregated.
 Valid block is broadcasted, hash, signature, inclusion proof and shard number are sent to the metachain.
+
+# Cross-shard transactions
