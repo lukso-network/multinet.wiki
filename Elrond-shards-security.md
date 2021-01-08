@@ -1,3 +1,5 @@
+[https://miro.com/app/board/o9J_lZCRJMw=/](https://miro.com/app/board/o9J_lZCRJMw=/)
+
 # Secure Proof of Stake
 Elrond in addition to stake-based consensus provides it's own way of proposing blocks.
 
