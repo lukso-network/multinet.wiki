@@ -16,3 +16,17 @@ DISCLAIMER: This is written in 20.01.2020r. State may change drastically.
 # What it really solves on the eth2.0 roadmap?
 ## look for `Execution Model`
 ![Roadmap of ethereum 2.0 via Vitalik Buterin](https://pbs.twimg.com/media/EoMLYGdVQAAv1q1?format=jpg&name=small)
+# How does it look like?
+![Infrastructure](https://swarm-gateways.net/bzz:/78a33de7ba633d7aa2bbcbbd46fd0758d07cae4cf73ddfe190b9d2da1c19a2c7/infrastructure.png)
+
+
+# How to setup
+You need to have google cloud account and billing enabled to perform this operation. It is good to know that google offers some cash to burn at trial.
+
+You need to have kubernetes and helm installed in your environment.
+
+### May be helpful:
+1. [Kubernetes install and config](https://cloud.google.com/kubernetes-engine/docs/quickstart)
+2. [Helm install](https://helm.sh/docs/intro/install/)
+
+ 
