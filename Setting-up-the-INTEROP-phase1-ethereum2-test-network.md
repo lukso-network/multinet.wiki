@@ -10,6 +10,13 @@ DISCLAIMER: This is written in 20.01.2020r. State may change drastically.
 
 ### Great work! Thanx, B.
 
+
+To read more about phase1:
+1. [Execution Model](https://ethresear.ch/t/executable-beacon-chain/8271)
+2. [Set Up execution locally](https://hackmd.io/SaxstUsvTiKhByiqe_ok3w?view)
+3. [Teku java execution simulation](https://github.com/txrx-research/teku/tree/phase1/phase1/src/main/kotlin/tech/pegasys/teku/phase1)
+
+
 # Clients used within this repository:
 1. Teku phase1 commit: `d7fec811ab1843fcb900d622389d64dcf414f3b3` from repo `ssh://git@github.com/txrx-research/teku.git`
 2. Catalyst (go-ethereum) phase1 commit: `67100e4ac7778c573e3ae57099426787e3e1bea5` from repo `git@github.com:mkalinin/go-ethereum.git`
