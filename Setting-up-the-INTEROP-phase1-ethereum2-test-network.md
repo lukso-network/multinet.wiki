@@ -15,6 +15,9 @@ To read more about phase1:
 1. [Execution Model](https://ethresear.ch/t/executable-beacon-chain/8271)
 2. [Set Up execution locally](https://hackmd.io/SaxstUsvTiKhByiqe_ok3w?view)
 3. [Teku java execution simulation](https://github.com/txrx-research/teku/tree/phase1/phase1/src/main/kotlin/tech/pegasys/teku/phase1)
+4. [Phase1 specification](https://github.com/ethereum/eth2.0-specs/blob/f135eff021483a832942373e7af0d82ae99aa58d/specs/phase1/beacon-chain.md#shardstate)
+5. [Dive into eth20](https://medium.com/stakefish/deeper-dive-into-ethereum-2-0-part-1-93c475a18735)
+6. [Overall concept of phase1](https://miro.com/app/board/o9J_lfq01jM=/)
 
 
 # Clients used within this repository:
