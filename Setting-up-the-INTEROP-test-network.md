@@ -15,4 +15,4 @@ DISCLAIMER: This is written in 20.01.2020r. State may change drastically.
 2. Catalyst (go-ethereum) phase1 commit: `67100e4ac7778c573e3ae57099426787e3e1bea5` from repo `git@github.com:mkalinin/go-ethereum.git`
 # What it really solves on the eth2.0 roadmap?
 ## look for `Execution Model`
-![Roadmap of ethereum 2.0 via Vitalik Buterin](https://pbs.twimg.com/media/EoMLYGdVQAAv1q1?format=jpg&name=large)
+![Roadmap of ethereum 2.0 via Vitalik Buterin](https://pbs.twimg.com/media/EoMLYGdVQAAv1q1?format=jpg&name=small)
