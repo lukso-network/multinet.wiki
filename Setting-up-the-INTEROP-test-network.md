@@ -41,6 +41,9 @@ Here are the steps that you need to take to bring it up:
 5. upgrade it via helm `helm upgrade -f multinet-cluster/values.yaml eth20 ./multinet-cluster/`
 6. Expose your pods, dashboards and other stuff (look below)
 
+**It will really take a while for the infrastructure to spin up. Please be patient** and just type `kubectl get pods -w` to see it live.
+
+
 ## Google Cloud Engine (GKE) Kubernetes
 In order to make `ReadWriteMany` on `common-data.yaml` and `deposits-storage.yml` you need to create NFS within region.
 To do this you must create 2 compute disks. One for common-data and one for deposits-storage
