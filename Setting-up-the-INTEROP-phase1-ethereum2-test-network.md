@@ -1,4 +1,5 @@
 DISCLAIMER: This is written in 20.01.2020r. State may change drastically.
+
 [RELEASE TAG](https://github.com/silesiacoin/multinet/releases/tag/v0.2-beta)
 # Special thanx to:
 1. Fabian Vogelsteller https://github.com/frozeman for supervising and leading the coop
