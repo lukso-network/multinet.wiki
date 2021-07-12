@@ -15,3 +15,6 @@
 Success!
 Your keys can be found at: $SOME_PATH/validator_keys
 ```
+6. List of all keys will be at $SOME_PATH/validator_keys/deposit_data-$TIMESTAMP.json
+7. Copy reach public keys field into spreadsheet. 
+8. If you can automate that public key extraction, provide some script 
