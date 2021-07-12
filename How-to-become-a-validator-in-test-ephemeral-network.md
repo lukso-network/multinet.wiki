@@ -4,7 +4,7 @@
 3. Use https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0 to get eth2 keys. You should have at least 100 of such keys.
 
 # HOW TO GET ETH1 KEYS:
-
+[Some article about it](http://help.silamoney.com/en/articles/4254246-how-to-generate-ethereum-keys)
 # HOW TO GET ETH2 KEYS:
 1. Download this: [Deposit cli](https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0)
 2. Unpack/Unzip downloaded package.
