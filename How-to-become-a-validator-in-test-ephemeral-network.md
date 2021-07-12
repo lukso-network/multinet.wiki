@@ -24,4 +24,4 @@ Your keys can be found at: $SOME_PATH/validator_keys
 `cat $SOME_PATH/validator_keys/deposit_data-$TIMESTAMP.json`
 2. Put it in [regex online](https://regex101.com/)
 3. In field regex type: `"[a-fA-F0-9]{96}"`
-4. click `export matches` at `Match Information`
+4. click `export matches` at `Match Information`. Click `plain text`
