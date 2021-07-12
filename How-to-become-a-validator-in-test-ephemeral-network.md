@@ -9,14 +9,14 @@
 1. Download this: [Deposit cli](https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0)
 2. Unpack/Unzip downloaded package.
 3. Make deposit cli executable `chmod +x ./deposit`
-4. `./deposit new-mnemonic` and follow the instructions. Its pretty straightforward. For more informations you can check [DOCUMENTATION](https://github.com/ethereum/eth2.0-deposit-cli/tree/v1.2.0#new-mnemonic-arguments). You will see a little rhino there, it will take a while.
+4. `./deposit new-mnemonic` and follow the instructions. Its pretty straightforward. For more informations you can check [DOCUMENTATION](https://github.com/ethereum/eth2.0-deposit-cli/tree/v1.2.0#new-mnemonic-arguments). You will see a little rhino there, it will take a while. Generate at least 10 keys
 5. After successful creation you should have output like this:
 ```sh
 Success!
 Your keys can be found at: $SOME_PATH/validator_keys
 ```
 6. List of all keys will be at `$SOME_PATH/validator_keys/deposit_data-$TIMESTAMP.json`
-7. Copy reach public keys field into spreadsheet. 
+7. Copy 10 first public keys field into spreadsheet. 
 8. If you can automate that public key extraction, provide some script.
 
 ## Hacky way to extract keys quickly from deposit CLI.
