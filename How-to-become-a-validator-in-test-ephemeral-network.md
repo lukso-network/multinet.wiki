@@ -1,0 +1,12 @@
+# How to participate
+1. Ask for permission to this file [LUKSO VALIDATORS EPHEMERAL](https://docs.google.com/spreadsheets/d/1dz3ZPZSWwJq8b-eDcnz84NVx-567l3VpXm15sueoYY8/edit?usp=sharing)
+2. Fill public keys ECDSA from metamask. Each column is a different person so next people should go from left to right
+3. Use https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0 to get eth2 keys. You should have at least 100 of such keys.
+
+# HOW TO GET ETH1 KEYS:
+
+# HOW TO GET ETH2 KEYS:
+1. Download this: [Deposit cli](https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0)
+2. Unpack/Unzip downloaded package.
+3. Make deposit cli executable `chmod +x ./deposit`
+4. `./deposit new-mnemonic` and follow the instructions. Its pretty straightforward. For more informations you can check [DOCUMENTATION](https://github.com/ethereum/eth2.0-deposit-cli/tree/v1.2.0#new-mnemonic-arguments). You will see a little rhino there, it will take a while.
