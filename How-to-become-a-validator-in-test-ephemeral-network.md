@@ -21,7 +21,9 @@ Your keys can be found at: $SOME_PATH/validator_keys
 
 
 ## Hacky way to extract keys quickly from deposit CLI.
-1. ```sh
+1. 
+```sh
 cat $SOME_PATH/validator_keys/deposit_data-$timestamp.json | grep -o '"pubkey": [^,]*' | sed 's/"pubkey"://g' | sed 's/"//g' | sed -e 's/^ /0x/'
 ```
 where $timestamp is your file name within folder
+#RETO_IS_REGEXP_MASTER
