@@ -9,7 +9,7 @@
 1. Download this: [Deposit cli](https://github.com/ethereum/eth2.0-deposit-cli/releases/tag/v1.2.0)
 2. Unpack/Unzip downloaded package.
 3. Make deposit cli executable `chmod +x ./deposit`
-4. `./deposit new-mnemonic` and follow the instructions. Its pretty straightforward. For more informations you can check [DOCUMENTATION](https://github.com/ethereum/eth2.0-deposit-cli/tree/v1.2.0#new-mnemonic-arguments). You will see a little rhino there, it will take a while. Generate at least 10 keys
+4. `./deposit new-mnemonic` and follow the instructions. Its pretty straightforward. For more informations you can check [DOCUMENTATION](https://github.com/ethereum/eth2.0-deposit-cli/tree/v1.2.0#new-mnemonic-arguments). You will see a little rhino there, it will take a while. Generate at least 10 keys. Pick `mainnet`
 5. After successful creation you should have output like this:
 ```sh
 Success!
