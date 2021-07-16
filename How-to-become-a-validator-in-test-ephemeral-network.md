@@ -19,3 +19,7 @@ Your keys can be found at: $SOME_PATH/validator_keys
    (this is only the public data, the private keys are stored in `validator_keys` directory, each in it's own file).
 7. Make sure you saved the mnemonic.
 8. Upload this file to the form.
+
+
+## Running software (Only linux supported atm):
+https://github.com/lukso-network/lukso-orchestrator/blob/885c0ef5a03ed1754826dfeafe0a42aa31231bf5/README.md
