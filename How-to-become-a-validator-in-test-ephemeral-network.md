@@ -23,3 +23,8 @@ Your keys can be found at: $SOME_PATH/validator_keys
 
 ## Running software (Only linux supported atm):
 https://github.com/lukso-network/lukso-orchestrator/blob/885c0ef5a03ed1754826dfeafe0a42aa31231bf5/README.md
+
+## Instruction to how import prysm keys
+```sh
+./validator accounts import --keys-dir=./$PATH_TO_DEPOSIT_CLI_DIRECTORY
+```
