@@ -29,5 +29,5 @@ https://github.com/lukso-network/vanguard-consensus-engine/releases/v0.0.16-alph
 
 ## Instruction to how import prysm keys
 ```sh
-./validator accounts import --keys-dir=./$PATH_TO_DEPOSIT_CLI_DIRECTORY
+./vanguard/v0.0.16-alpha/validator accounts import --keys-dir=./$PATH_TO_DEPOSIT_CLI_DIRECTORY
 ```
